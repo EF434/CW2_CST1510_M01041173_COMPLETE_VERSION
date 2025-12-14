@@ -1,4 +1,0 @@
-Alice,$2b$12$4sCJlhWDC8oxa2EwYFmfiu3wOnO1bE0tQcfrrzPe3X4I6Vw.QtOmu,analyst
-Emaan,$2b$12$jMb2O9ryiaSv9Tl5Jnwuk.d1fO3PsIGQCaVcRvIRC0dRNkbqa794C,admin
-Brian,$2b$12$QHIzOgo5JAMF5GDt8CPRtuPrcB47BCwWwgYiUYPN2unyzAsXrSV/a,user
-Alex,$2b$12$hX6QXDDa.KQOqaWMw7kFYu6rBFftM1y.za6L3C4nhE.Eg8mW6FIGC,user
